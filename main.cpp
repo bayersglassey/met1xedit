@@ -751,7 +751,7 @@ void addroom(){
         room->id=roomid++;
         room->tileset=NULL;
         room->uscroll=room->dscroll=room->lscroll=room->rscroll=0;
-        for(i=0;i<textlen;i++)room->name[i]='\0';
+        for(i=0;i<textlen+1;i++)room->name[i]='\0';
         for(i=0;i<roomh;i++){
             for(j=0;j<roomw;j++){
                 room->map[i][j]=0;
