@@ -1,0 +1,21 @@
+
+"Metroid 1x" Map Editor
+
+Escape: Exit
+
+Shift-Home: New tileset
+Shift-End: Delete tileset
+Shift-Pageup: Next tileset
+Shift-Pagedown: Previous tileset
+
+Backquote: Change tileset name
+
+Home: More tiles
+End: Less tiles
+Pageup: Next tile
+Pagedown: Previous tile
+
+Control: Hold to enter precision mode (acts on tile quadrants)
+Left/Right/Up/Down: Pick tile quadrant
+
+Enter: Pick tile image
