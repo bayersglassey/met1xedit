@@ -1,1 +1,1 @@
-g++ -g -o main $(sdl-config --cflags --libs) main.cpp
+g++ -g -o main -Wno-write-strings $(sdl-config --cflags --libs) main.cpp
