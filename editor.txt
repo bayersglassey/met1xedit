@@ -3,6 +3,14 @@
 
 Escape: Exit
 
+F1: Tileset editor
+F2: Room editor
+F3: Map editor
+
+
+Tileset editor:
+---------------
+
 Shift-Home: New tileset
 Shift-End: Delete tileset
 Shift-Pageup: Next tileset
@@ -19,3 +27,25 @@ Control: Hold to enter precision mode (acts on tile quadrants)
 Left/Right/Up/Down: Pick tile quadrant
 
 Enter: Pick tile image
+
+
+Room editor:
+------------
+
+Arrow keys: Pick tile
+Shift + Arrow keys: Pick room (same as on Map editor screen)
+
+(TODO: Finish listing controls...)
+
+
+Map editor:
+-----------
+
+`: Edit filename
+L: Load
+S: Save
+
+Arrow keys: Scroll
+Shift + Arrow keys: Pick room
+
+(TODO: Finish listing controls...)
